@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>For you, My love</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="garden">
+
+        <h1>A little something for you</h1>
+
+        <p class="subtitle">
+            click on a petal to reveal a message.
+        </p>
+
+        <div class="flower-container">
+
+            <!-- STEM -->
+            <div class="stem"></div>
+
+            <!-- LEAVES -->
+            <div class="leaf leaf-left"></div>
+            <div class="leaf leaf-right"></div>
+
+            <!-- SIX PETALS -->
+            <button class="petal petal-1" aria-label="Petal 1"></button>
+            <button class="petal petal-2" aria-label="Petal 2"></button>
+            <button class="petal petal-3" aria-label="Petal 3"></button>
+            <button class="petal petal-4" aria-label="Petal 4"></button>
+            <button class="petal petal-5" aria-label="Petal 5"></button>
+            <button class="petal petal-6" aria-label="Petal 6"></button>
+
+            <!-- FLOWER CENTER -->
+            <div class="flower-center"></div>
+
+        </div>
+
+        <!-- POPUP BACKGROUND -->
+        <div class="popup-overlay" id="popupOverlay"></div>
+
+        <!-- MESSAGE POPUP -->
+        <div class="message-popup" id="letterPopup">
+
+            <button class="close-button" id="closeLetter"
+                aria-label="Close message">×</button>
+
+            <h2 id="popupTitle"></h2>
+
+            <div id="popupMessage"></div>
+
+        </div>
+    
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
